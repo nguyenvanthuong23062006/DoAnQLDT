@@ -1,0 +1,595 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\formthemsv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\formthemsv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\formthemsv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\formthemsv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|c:\\users\\thuong\\source\\repos\\quanlydaotao\\quanlydaotao\\formnhapdiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\formnhapdiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\formnhapdiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\formnhapdiem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\ucgiangvienchitietgiangday.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\ucgiangvienchitietgiangday.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\ucgiangvienchitietgiangday.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\ucgiangvienchitietgiangday.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\danhmucgiangvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\danhmucgiangvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\dangnhap.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\ucadminphanconggv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\ucadminphanconggv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\ucadminphanconggv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\ucadminphanconggv.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\danhmucgiangvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\danhmucgiangvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\ucadmingiangvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\ucadmingiangvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\ucadmingiangvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\ucadmingiangvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\auc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\auc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\ucadminsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\ucadminsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\ucadminsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\ucadminsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\danhmucsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\danhmucsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\formcapnhatsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\formcapnhatsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\ucsinhvienchitiet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\ucsinhvienchitiet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\ucsinhvienchitiet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\ucsinhvienchitiet.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\danhmucsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\danhmucsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\danhmucsinhvien.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\danhmucsinhvien.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\formchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\formchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\thongbao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\thongbao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\thongbao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\thongbao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\formchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\formchinh.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\themgiangvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\themgiangvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\danhmucadmin2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\danhmucadmin2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\danhmucadmin2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\danhmucadmin2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\danhmucadmin2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\danhmucadmin2.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\test.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\auc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\auc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\quanlydaotao\\formcapnhatsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D998E8CD-F6A8-4CD4-A280-A2D8DC7E6CCE}|QuanLyDaoTao\\QuanLyDaoTao.csproj|solutionrelative:quanlydaotao\\formcapnhatsinhvien.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{b1e99781-ab81-11d0-b683-00aa00a3ee26}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{25f7e850-ffa1-11d0-b63f-00a0c922e851}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{74946827-37a0-11d2-a273-00c04f8ef4ff}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormThemSV.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\FormThemSV.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\FormThemSV.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\FormThemSV.cs [Design]",
+              "RelativeToolTip": "QuanLyDaoTao\\FormThemSV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-06T03:48:41.324Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\Program.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\Program.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\Program.cs",
+              "RelativeToolTip": "QuanLyDaoTao\\Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAiwBIAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T12:55:01.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "FormThemSV.cs",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\FormThemSV.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\FormThemSV.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\FormThemSV.cs",
+              "RelativeToolTip": "QuanLyDaoTao\\FormThemSV.cs",
+              "ViewState": "AgIAAHsAAAAAAAAAAAAAAJAAAABSAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-30T04:54:15.602Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "FormNhapDiem.cs",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\FormNhapDiem.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\FormNhapDiem.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\FormNhapDiem.cs",
+              "RelativeToolTip": "QuanLyDaoTao\\FormNhapDiem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAKgAAABUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T09:06:22.792Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "FormNhapDiem.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\FormNhapDiem.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\FormNhapDiem.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\FormNhapDiem.cs [Design]",
+              "RelativeToolTip": "QuanLyDaoTao\\FormNhapDiem.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T09:03:54.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "UCGiangVienChiTietGiangDay.cs",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCGiangVienChiTietGiangDay.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\UCGiangVienChiTietGiangDay.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCGiangVienChiTietGiangDay.cs",
+              "RelativeToolTip": "QuanLyDaoTao\\UCGiangVienChiTietGiangDay.cs",
+              "ViewState": "AgIAAEAAAAAAAAAAAIAwwFwAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T09:24:13.87Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "UCGiangVienChiTietGiangDay.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCGiangVienChiTietGiangDay.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\UCGiangVienChiTietGiangDay.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCGiangVienChiTietGiangDay.cs [Design]",
+              "RelativeToolTip": "QuanLyDaoTao\\UCGiangVienChiTietGiangDay.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T04:53:11.235Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "DanhMucGiangVien.cs",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DanhMucGiangVien.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\DanhMucGiangVien.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DanhMucGiangVien.cs",
+              "RelativeToolTip": "QuanLyDaoTao\\DanhMucGiangVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwBUAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-03T09:18:56.82Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DangNhap.cs",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\DangNhap.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DangNhap.cs",
+              "RelativeToolTip": "QuanLyDaoTao\\DangNhap.cs",
+              "ViewState": "AgIAAD0AAAAAAAAAAAApwE8AAAA+AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T05:09:14.632Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "DangNhap.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DangNhap.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\DangNhap.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DangNhap.cs [Design]",
+              "RelativeToolTip": "QuanLyDaoTao\\DangNhap.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-30T04:30:11.749Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "UCAdminPhanCongGV.cs",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCAdminPhanCongGV.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\UCAdminPhanCongGV.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCAdminPhanCongGV.cs",
+              "RelativeToolTip": "QuanLyDaoTao\\UCAdminPhanCongGV.cs",
+              "ViewState": "AgIAAAoCAAAAAAAAAAAawCoCAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-29T08:51:13.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "UCAdminPhanCongGV.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCAdminPhanCongGV.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\UCAdminPhanCongGV.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCAdminPhanCongGV.cs [Design]",
+              "RelativeToolTip": "QuanLyDaoTao\\UCAdminPhanCongGV.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-30T04:27:56.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "DanhMucGiangVien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DanhMucGiangVien.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\DanhMucGiangVien.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DanhMucGiangVien.cs [Design]",
+              "RelativeToolTip": "QuanLyDaoTao\\DanhMucGiangVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-28T11:32:47.239Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "UCAdminGiangVien.cs",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCAdminGiangVien.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\UCAdminGiangVien.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCAdminGiangVien.cs",
+              "RelativeToolTip": "QuanLyDaoTao\\UCAdminGiangVien.cs",
+              "ViewState": "AgIAADkAAAAAAAAAAAAEwE0AAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T09:24:11.391Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "UCAdminGiangVien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCAdminGiangVien.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\UCAdminGiangVien.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCAdminGiangVien.cs [Design]",
+              "RelativeToolTip": "QuanLyDaoTao\\UCAdminGiangVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T04:29:01.951Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "AUC.cs",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\AUC.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\AUC.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\AUC.cs",
+              "RelativeToolTip": "QuanLyDaoTao\\AUC.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-06T12:57:41.125Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "UCAdminSinhVien.cs",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCAdminSinhVien.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\UCAdminSinhVien.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCAdminSinhVien.cs",
+              "RelativeToolTip": "QuanLyDaoTao\\UCAdminSinhVien.cs",
+              "ViewState": "AgIAAP4AAAAAAAAAAAAmwA8BAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T09:25:50.447Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "UCAdminSinhVien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCAdminSinhVien.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\UCAdminSinhVien.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCAdminSinhVien.cs [Design]",
+              "RelativeToolTip": "QuanLyDaoTao\\UCAdminSinhVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-06T13:18:19.668Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "DanhMucSinhVien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DanhMucSinhVien.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\DanhMucSinhVien.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DanhMucSinhVien.cs [Design]",
+              "RelativeToolTip": "QuanLyDaoTao\\DanhMucSinhVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T04:19:01.699Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "FormCapNhatSinhVien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\FormCapNhatSinhVien.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\FormCapNhatSinhVien.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\FormCapNhatSinhVien.cs [Design]",
+              "RelativeToolTip": "QuanLyDaoTao\\FormCapNhatSinhVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-06T11:00:52.936Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "UCSinhVienChiTiet.cs",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCSinhVienChiTiet.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\UCSinhVienChiTiet.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCSinhVienChiTiet.cs",
+              "RelativeToolTip": "QuanLyDaoTao\\UCSinhVienChiTiet.cs",
+              "ViewState": "AgIAACQAAAAAAAAAAAAnwDkAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T12:42:34.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "UCSinhVienChiTiet.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCSinhVienChiTiet.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\UCSinhVienChiTiet.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\UCSinhVienChiTiet.cs [Design]",
+              "RelativeToolTip": "QuanLyDaoTao\\UCSinhVienChiTiet.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-06T03:28:13.173Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "DanhMucSinhVien.cs",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DanhMucSinhVien.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\DanhMucSinhVien.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DanhMucSinhVien.cs",
+              "RelativeToolTip": "QuanLyDaoTao\\DanhMucSinhVien.cs",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAACYAAAA/AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-12T04:38:58.448Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "DanhMucSinhVien.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DanhMucSinhVien.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\DanhMucSinhVien.Designer.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DanhMucSinhVien.Designer.cs",
+              "RelativeToolTip": "QuanLyDaoTao\\DanhMucSinhVien.Designer.cs",
+              "ViewState": "AgIAABsAAAAAAAAAAAAYwCcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-26T12:47:16.326Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "FormChinh.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\FormChinh.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\FormChinh.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\FormChinh.cs [Design]",
+              "RelativeToolTip": "QuanLyDaoTao\\FormChinh.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T04:18:39.047Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "ThongBao.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\ThongBao.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\ThongBao.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\ThongBao.cs [Design]",
+              "RelativeToolTip": "QuanLyDaoTao\\ThongBao.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-17T06:56:04.581Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "ThongBao.cs",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\ThongBao.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\ThongBao.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\ThongBao.cs",
+              "RelativeToolTip": "QuanLyDaoTao\\ThongBao.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACgAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-05T04:32:29.54Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "FormChinh.cs",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\FormChinh.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\FormChinh.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\FormChinh.cs",
+              "RelativeToolTip": "QuanLyDaoTao\\FormChinh.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAUwCYAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-20T05:07:50.266Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ThemGiangVien.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\ThemGiangVien.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\ThemGiangVien.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\ThemGiangVien.cs [Design]",
+              "RelativeToolTip": "QuanLyDaoTao\\ThemGiangVien.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T03:00:54.901Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "DanhMucAdmin2.cs",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DanhMucAdmin2.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\DanhMucAdmin2.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DanhMucAdmin2.cs",
+              "RelativeToolTip": "QuanLyDaoTao\\DanhMucAdmin2.cs",
+              "ViewState": "AgIAAC4AAAAAAAAAAIA8wDkAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-15T08:35:35.898Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "DanhMucAdmin2.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DanhMucAdmin2.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\DanhMucAdmin2.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DanhMucAdmin2.cs [Design]",
+              "RelativeToolTip": "QuanLyDaoTao\\DanhMucAdmin2.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-06T11:18:16.158Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "DanhMucAdmin2.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DanhMucAdmin2.Designer.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\DanhMucAdmin2.Designer.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\DanhMucAdmin2.Designer.cs",
+              "RelativeToolTip": "QuanLyDaoTao\\DanhMucAdmin2.Designer.cs",
+              "ViewState": "AgIAAHIAAAAAAAAAAADgv3IAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-11T11:20:34.102Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "test.cs",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\test.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\test.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\test.cs",
+              "RelativeToolTip": "QuanLyDaoTao\\test.cs",
+              "ViewState": "AgIAABAAAAAAAAAAAAD4vxsAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-06T10:35:18.34Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "test.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\test.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\test.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\test.cs [Design]",
+              "RelativeToolTip": "QuanLyDaoTao\\test.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-06T10:34:27.878Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "AUC.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\AUC.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\AUC.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\AUC.cs [Design]",
+              "RelativeToolTip": "QuanLyDaoTao\\AUC.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-11-06T12:57:04.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "FormCapNhatSinhVien.cs",
+              "DocumentMoniker": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\FormCapNhatSinhVien.cs",
+              "RelativeDocumentMoniker": "QuanLyDaoTao\\FormCapNhatSinhVien.cs",
+              "ToolTip": "C:\\Users\\thuong\\source\\repos\\QuanLyDaoTao\\QuanLyDaoTao\\FormCapNhatSinhVien.cs",
+              "RelativeToolTip": "QuanLyDaoTao\\FormCapNhatSinhVien.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADkAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-16T12:59:17.583Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
